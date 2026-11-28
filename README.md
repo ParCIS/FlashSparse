@@ -162,3 +162,15 @@ pip install torch_geometric
 > +  Go to project `eva/accuracy/gcn/` directory.
 > + `python eva_gcn.py`. (about 1 minutes)
 > +  Check the result in `result/Baseline/gcn/accuracy.csv`.
+
+## Citation
+
+```bibtex
+@inproceedings{shi2025flashsparse,
+  title={Flashsparse: Minimizing computation redundancy for fast sparse matrix multiplications on tensor cores},
+  author={Shi, Jinliang and Li, Shigang and Xu, Youxuan and Fu, Rongtian and Wang, Xueying and Wu, Tong},
+  booktitle={Proceedings of the 30th ACM SIGPLAN Annual Symposium on Principles and Practice of Parallel Programming},
+  pages={312--325},
+  year={2025}
+}
+```
